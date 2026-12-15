@@ -2,7 +2,7 @@
     "modules":  [
                     "getreuer/select_word",
                     "getreuer/speculative_hold",
-                    "elpekenin/generics",
+                    "elpekenin/colors",
                     "elpekenin/ledmap",
                     "live_map_bridge"
                 ]
