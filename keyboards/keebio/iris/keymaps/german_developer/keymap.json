@@ -1,0 +1,9 @@
+﻿{
+    "modules":  [
+                    "getreuer/select_word",
+                    "getreuer/speculative_hold",
+                    "elpekenin/generics",
+                    "elpekenin/ledmap",
+                    "live_map_bridge"
+                ]
+}
